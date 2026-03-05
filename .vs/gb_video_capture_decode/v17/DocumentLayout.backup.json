@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "G:\\My Drive\\DEV\\VisualStudio\\gb_video_capture_decode\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|gb_video_capture_decode||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2777116-709C-421B-96ED-2C78683DD00F}|gb_video_capture_decode\\gb_video_capture_decode.csproj|g:\\my drive\\dev\\visualstudio\\gb_video_capture_decode\\gb_video_capture_decode\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A2777116-709C-421B-96ED-2C78683DD00F}|gb_video_capture_decode\\gb_video_capture_decode.csproj|solutionrelative:gb_video_capture_decode\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2777116-709C-421B-96ED-2C78683DD00F}|gb_video_capture_decode\\gb_video_capture_decode.csproj|G:\\My Drive\\DEV\\VisualStudio\\gb_video_capture_decode\\gb_video_capture_decode\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2777116-709C-421B-96ED-2C78683DD00F}|gb_video_capture_decode\\gb_video_capture_decode.csproj|solutionrelative:gb_video_capture_decode\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2777116-709C-421B-96ED-2C78683DD00F}|gb_video_capture_decode\\gb_video_capture_decode.csproj|G:\\My Drive\\DEV\\VisualStudio\\gb_video_capture_decode\\gb_video_capture_decode\\gameboygifencoder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2777116-709C-421B-96ED-2C78683DD00F}|gb_video_capture_decode\\gb_video_capture_decode.csproj|solutionrelative:gb_video_capture_decode\\gameboygifencoder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2777116-709C-421B-96ED-2C78683DD00F}|gb_video_capture_decode\\gb_video_capture_decode.csproj|g:\\my drive\\dev\\visualstudio\\gb_video_capture_decode\\gb_video_capture_decode\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "gb_video_capture_decode",
+              "DocumentMoniker": "G:\\My Drive\\DEV\\VisualStudio\\gb_video_capture_decode\\gb_video_capture_decode\\gb_video_capture_decode.csproj",
+              "RelativeDocumentMoniker": "gb_video_capture_decode\\gb_video_capture_decode.csproj",
+              "ToolTip": "G:\\My Drive\\DEV\\VisualStudio\\gb_video_capture_decode\\gb_video_capture_decode\\gb_video_capture_decode.csproj",
+              "RelativeToolTip": "gb_video_capture_decode\\gb_video_capture_decode.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-03-05T23:30:32.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "G:\\My Drive\\DEV\\VisualStudio\\gb_video_capture_decode\\gb_video_capture_decode\\Form1.cs",
+              "RelativeDocumentMoniker": "gb_video_capture_decode\\Form1.cs",
+              "ToolTip": "G:\\My Drive\\DEV\\VisualStudio\\gb_video_capture_decode\\gb_video_capture_decode\\Form1.cs [Design]",
+              "RelativeToolTip": "gb_video_capture_decode\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T16:05:39.284Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameBoyGifEncoder.cs",
+              "DocumentMoniker": "G:\\My Drive\\DEV\\VisualStudio\\gb_video_capture_decode\\gb_video_capture_decode\\GameBoyGifEncoder.cs",
+              "RelativeDocumentMoniker": "gb_video_capture_decode\\GameBoyGifEncoder.cs",
+              "ToolTip": "G:\\My Drive\\DEV\\VisualStudio\\gb_video_capture_decode\\gb_video_capture_decode\\GameBoyGifEncoder.cs",
+              "RelativeToolTip": "gb_video_capture_decode\\GameBoyGifEncoder.cs",
+              "ViewState": "AgIAAJ8AAAAAAAAAAAAuwGYAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T19:17:28.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "G:\\My Drive\\DEV\\VisualStudio\\gb_video_capture_decode\\gb_video_capture_decode\\Form1.cs",
+              "RelativeDocumentMoniker": "gb_video_capture_decode\\Form1.cs",
+              "ToolTip": "G:\\My Drive\\DEV\\VisualStudio\\gb_video_capture_decode\\gb_video_capture_decode\\Form1.cs*",
+              "RelativeToolTip": "gb_video_capture_decode\\Form1.cs*",
+              "ViewState": "AgIAAMEEAAAAAAAAAAAtwM8EAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T17:33:57.089Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
